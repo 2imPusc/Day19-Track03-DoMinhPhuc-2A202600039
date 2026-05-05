@@ -25,9 +25,23 @@ load_dotenv()
 
 
 ENTITY_EXTRACT_PROMPT = """Extract the most important named entities from the question.
-Return strict JSON: {"entities": ["entity1", "entity2"]}.
-Use canonical full names when possible (e.g., "Porsche 911" not "the 911").
-Return at most 3 entities. If unsure, return the most specific noun."""
+
+Rules:
+- Prefer CONCRETE PROPER NOUNS only: specific brand names, product names, person names, place names (e.g., "Porsche", "Ferdinand Porsche", "Le Mans", "Volkswagen Group").
+- SKIP abstract / descriptive / generic words: "competitors", "supercar", "title", "members", "engineers", "history", "brand", "models", "cars", "company".
+- For comparative or aggregate questions ("competitors of X", "members of X family", "engineers at X"), the entity to extract is X — NOT the comparison/aggregate word.
+- Use canonical full names (e.g., "Porsche 911" not "the 911").
+- Return AT MOST 3 entities. Skip stop words.
+
+Return strict JSON: {"entities": ["entity1", "entity2"]}
+
+Examples:
+Q: "Who founded Porsche?" → {"entities": ["Porsche"]}
+Q: "Who are Porsche's main supercar competitors?" → {"entities": ["Porsche"]}
+Q: "Name notable engineers in Porsche's racing history." → {"entities": ["Porsche"]}
+Q: "List members of the Porsche-Piëch family." → {"entities": ["Porsche-Piëch family", "Porsche"]}
+Q: "Compare the Porsche 911 to the Ferrari F40." → {"entities": ["Porsche 911", "Ferrari F40"]}
+Q: "How many Le Mans wins did the 919 Hybrid achieve?" → {"entities": ["Porsche 919 Hybrid", "24 Hours of Le Mans"]}"""
 
 ANSWER_PROMPT = """You are a knowledge assistant. Use the graph context below to answer the question.
 
