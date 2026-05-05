@@ -1,0 +1,482 @@
+{
+  "Porsche": {
+    "url": "https://en.wikipedia.org/wiki/Porsche",
+    "depth": 0,
+    "file": "data\\raw\\porsche.txt",
+    "n_chars": 26870
+  },
+  "Porsche SE": {
+    "url": "https://en.wikipedia.org/wiki/Porsche_SE",
+    "depth": 0,
+    "file": "data\\raw\\porsche_se.txt",
+    "n_chars": 11357
+  },
+  "Volkswagen Group": {
+    "url": "https://en.wikipedia.org/wiki/Volkswagen_Group",
+    "depth": 0,
+    "file": "data\\raw\\volkswagen_group.txt",
+    "n_chars": 32385
+  },
+  "Porsche in motorsport": {
+    "url": "https://en.wikipedia.org/wiki/Porsche_in_motorsport",
+    "depth": 0,
+    "file": "data\\raw\\porsche_in_motorsport.txt",
+    "n_chars": 42275
+  },
+  "Porsche 911": {
+    "url": "https://en.wikipedia.org/wiki/Porsche_911",
+    "depth": 0,
+    "file": "data\\raw\\porsche_911.txt",
+    "n_chars": 75620
+  },
+  "Porsche 911 GT3": {
+    "url": "https://en.wikipedia.org/wiki/Porsche_911_GT3",
+    "depth": 0,
+    "file": "data\\raw\\porsche_911_gt3.txt",
+    "n_chars": 48169
+  },
+  "Porsche 911 GT2": {
+    "url": "https://en.wikipedia.org/wiki/Porsche_911_GT2",
+    "depth": 0,
+    "file": "data\\raw\\porsche_911_gt2.txt",
+    "n_chars": 13353
+  },
+  "Porsche 928": {
+    "url": "https://en.wikipedia.org/wiki/Porsche_928",
+    "depth": 0,
+    "file": "data\\raw\\porsche_928.txt",
+    "n_chars": 28375
+  },
+  "Porsche 944": {
+    "url": "https://en.wikipedia.org/wiki/Porsche_944",
+    "depth": 0,
+    "file": "data\\raw\\porsche_944.txt",
+    "n_chars": 29509
+  },
+  "Porsche 959": {
+    "url": "https://en.wikipedia.org/wiki/Porsche_959",
+    "depth": 0,
+    "file": "data\\raw\\porsche_959.txt",
+    "n_chars": 13933
+  },
+  "Porsche Carrera GT": {
+    "url": "https://en.wikipedia.org/wiki/Porsche_Carrera_GT",
+    "depth": 0,
+    "file": "data\\raw\\porsche_carrera_gt.txt",
+    "n_chars": 8071
+  },
+  "Porsche 918 Spyder": {
+    "url": "https://en.wikipedia.org/wiki/Porsche_918_Spyder",
+    "depth": 0,
+    "file": "data\\raw\\porsche_918_spyder.txt",
+    "n_chars": 8976
+  },
+  "Porsche 550": {
+    "url": "https://en.wikipedia.org/wiki/Porsche_550",
+    "depth": 0,
+    "file": "data\\raw\\porsche_550.txt",
+    "n_chars": 6819
+  },
+  "Porsche 904": {
+    "url": "https://en.wikipedia.org/wiki/Porsche_904",
+    "depth": 0,
+    "file": "data\\raw\\porsche_904.txt",
+    "n_chars": 9893
+  },
+  "Porsche 935": {
+    "url": "https://en.wikipedia.org/wiki/Porsche_935",
+    "depth": 0,
+    "file": "data\\raw\\porsche_935.txt",
+    "n_chars": 26762
+  },
+  "Porsche Boxster and Cayman": {
+    "url": "https://en.wikipedia.org/wiki/Porsche_Boxster_and_Cayman",
+    "depth": 0,
+    "file": "data\\raw\\porsche_boxster_and_cayman.txt",
+    "n_chars": 25165
+  },
+  "Porsche Cayenne": {
+    "url": "https://en.wikipedia.org/wiki/Porsche_Cayenne",
+    "depth": 0,
+    "file": "data\\raw\\porsche_cayenne.txt",
+    "n_chars": 24959
+  },
+  "Porsche Panamera": {
+    "url": "https://en.wikipedia.org/wiki/Porsche_Panamera",
+    "depth": 0,
+    "file": "data\\raw\\porsche_panamera.txt",
+    "n_chars": 19083
+  },
+  "Porsche Macan": {
+    "url": "https://en.wikipedia.org/wiki/Porsche_Macan",
+    "depth": 0,
+    "file": "data\\raw\\porsche_macan.txt",
+    "n_chars": 7797
+  },
+  "Porsche Taycan": {
+    "url": "https://en.wikipedia.org/wiki/Porsche_Taycan",
+    "depth": 0,
+    "file": "data\\raw\\porsche_taycan.txt",
+    "n_chars": 14452
+  },
+  "Porsche Mission X": {
+    "url": "https://en.wikipedia.org/wiki/Porsche_Mission_X",
+    "depth": 0,
+    "file": "data\\raw\\porsche_mission_x.txt",
+    "n_chars": 1543
+  },
+  "Porsche 917": {
+    "url": "https://en.wikipedia.org/wiki/Porsche_917",
+    "depth": 0,
+    "file": "data\\raw\\porsche_917.txt",
+    "n_chars": 38262
+  },
+  "Porsche 956": {
+    "url": "https://en.wikipedia.org/wiki/Porsche_956",
+    "depth": 0,
+    "file": "data\\raw\\porsche_956.txt",
+    "n_chars": 5836
+  },
+  "Porsche 962": {
+    "url": "https://en.wikipedia.org/wiki/Porsche_962",
+    "depth": 0,
+    "file": "data\\raw\\porsche_962.txt",
+    "n_chars": 12169
+  },
+  "Porsche 919 Hybrid": {
+    "url": "https://en.wikipedia.org/wiki/Porsche_919_Hybrid",
+    "depth": 0,
+    "file": "data\\raw\\porsche_919_hybrid.txt",
+    "n_chars": 41277
+  },
+  "Porsche RS Spyder": {
+    "url": "https://en.wikipedia.org/wiki/Porsche_RS_Spyder",
+    "depth": 0,
+    "file": "data\\raw\\porsche_rs_spyder.txt",
+    "n_chars": 7471
+  },
+  "24 Hours of Le Mans": {
+    "url": "https://en.wikipedia.org/wiki/24_Hours_of_Le_Mans",
+    "depth": 0,
+    "file": "data\\raw\\24_hours_of_le_mans.txt",
+    "n_chars": 51118
+  },
+  "Ferdinand Porsche": {
+    "url": "https://en.wikipedia.org/wiki/Ferdinand_Porsche",
+    "depth": 0,
+    "file": "data\\raw\\ferdinand_porsche.txt",
+    "n_chars": 26477
+  },
+  "Ferry Porsche": {
+    "url": "https://en.wikipedia.org/wiki/Ferry_Porsche",
+    "depth": 0,
+    "file": "data\\raw\\ferry_porsche.txt",
+    "n_chars": 19823
+  },
+  "Ferdinand Piëch": {
+    "url": "https://en.wikipedia.org/wiki/Ferdinand_Pi%C3%ABch",
+    "depth": 0,
+    "file": "data\\raw\\ferdinand_piëch.txt",
+    "n_chars": 22130
+  },
+  "Wolfgang Porsche": {
+    "url": "https://en.wikipedia.org/wiki/Wolfgang_Porsche",
+    "depth": 0,
+    "file": "data\\raw\\wolfgang_porsche.txt",
+    "n_chars": 1263
+  },
+  "Oliver Blume": {
+    "url": "https://en.wikipedia.org/wiki/Oliver_Blume",
+    "depth": 0,
+    "file": "data\\raw\\oliver_blume.txt",
+    "n_chars": 1332
+  },
+  "Hans Mezger": {
+    "url": "https://en.wikipedia.org/wiki/Hans_Mezger",
+    "depth": 0,
+    "file": "data\\raw\\hans_mezger.txt",
+    "n_chars": 2378
+  },
+  "Norbert Singer": {
+    "url": "https://en.wikipedia.org/wiki/Norbert_Singer",
+    "depth": 0,
+    "file": "data\\raw\\norbert_singer.txt",
+    "n_chars": 2262
+  },
+  "Hurley Haywood": {
+    "url": "https://en.wikipedia.org/wiki/Hurley_Haywood",
+    "depth": 0,
+    "file": "data\\raw\\hurley_haywood.txt",
+    "n_chars": 2577
+  },
+  "Walter Röhrl": {
+    "url": "https://en.wikipedia.org/wiki/Walter_R%C3%B6hrl",
+    "depth": 0,
+    "file": "data\\raw\\walter_röhrl.txt",
+    "n_chars": 6357
+  },
+  "Dual-clutch transmission": {
+    "url": "https://en.wikipedia.org/wiki/Dual-clutch_transmission",
+    "depth": 0,
+    "file": "data\\raw\\dual_clutch_transmission.txt",
+    "n_chars": 8888
+  },
+  "Ferrari": {
+    "url": "https://en.wikipedia.org/wiki/Ferrari",
+    "depth": 0,
+    "file": "data\\raw\\ferrari.txt",
+    "n_chars": 32049
+  },
+  "Lamborghini": {
+    "url": "https://en.wikipedia.org/wiki/Lamborghini",
+    "depth": 0,
+    "file": "data\\raw\\lamborghini.txt",
+    "n_chars": 29610
+  },
+  "McLaren Automotive": {
+    "url": "https://en.wikipedia.org/wiki/McLaren_Automotive",
+    "depth": 0,
+    "file": "data\\raw\\mclaren_automotive.txt",
+    "n_chars": 12139
+  },
+  "Bugatti": {
+    "url": "https://en.wikipedia.org/wiki/Bugatti",
+    "depth": 0,
+    "file": "data\\raw\\bugatti.txt",
+    "n_chars": 12008
+  },
+  "Anton Piëch": {
+    "url": "https://en.wikipedia.org/wiki/Anton_Pi%C3%ABch",
+    "depth": 1,
+    "file": "data\\raw\\anton_piëch.txt",
+    "n_chars": 5038
+  },
+  "Capital Group Companies": {
+    "url": "https://en.wikipedia.org/wiki/Capital_Group_Companies",
+    "depth": 1,
+    "file": "data\\raw\\capital_group_companies.txt",
+    "n_chars": 4850
+  },
+  "ERuf Model A": {
+    "url": "https://en.wikipedia.org/wiki/ERuf_Model_A",
+    "depth": 1,
+    "file": "data\\raw\\eruf_model_a.txt",
+    "n_chars": 1653
+  },
+  "Ferdinand Alexander Porsche": {
+    "url": "https://en.wikipedia.org/wiki/Ferdinand_Alexander_Porsche",
+    "depth": 1,
+    "file": "data\\raw\\ferdinand_alexander_porsche.txt",
+    "n_chars": 7730
+  },
+  "List of Porsche concept vehicles": {
+    "url": "https://en.wikipedia.org/wiki/List_of_Porsche_concept_vehicles",
+    "depth": 1,
+    "file": "data\\raw\\list_of_porsche_concept_vehicles.txt",
+    "n_chars": 2936
+  },
+  "List of Porsche engines": {
+    "url": "https://en.wikipedia.org/wiki/List_of_Porsche_engines",
+    "depth": 1,
+    "file": "data\\raw\\list_of_porsche_engines.txt",
+    "n_chars": 56864
+  },
+  "List of Porsche vehicles": {
+    "url": "https://en.wikipedia.org/wiki/List_of_Porsche_vehicles",
+    "depth": 1,
+    "file": "data\\raw\\list_of_porsche_vehicles.txt",
+    "n_chars": 1288
+  },
+  "Lohner–Porsche": {
+    "url": "https://en.wikipedia.org/wiki/Lohner%E2%80%93Porsche",
+    "depth": 1,
+    "file": "data\\raw\\lohnerporsche.txt",
+    "n_chars": 6579
+  },
+  "Louise Piëch": {
+    "url": "https://en.wikipedia.org/wiki/Louise_Pi%C3%ABch",
+    "depth": 1,
+    "file": "data\\raw\\louise_piëch.txt",
+    "n_chars": 1092
+  },
+  "Nürburgring": {
+    "url": "https://en.wikipedia.org/wiki/N%C3%BCrburgring",
+    "depth": 1,
+    "file": "data\\raw\\nürburgring.txt",
+    "n_chars": 51570
+  },
+  "Porsche-Arena": {
+    "url": "https://en.wikipedia.org/wiki/Porsche-Arena",
+    "depth": 1,
+    "file": "data\\raw\\porsche_arena.txt",
+    "n_chars": 1289
+  },
+  "Porsche–Piëch family": {
+    "url": "https://en.wikipedia.org/wiki/Porsche%E2%80%93Pi%C3%ABch_family",
+    "depth": 1,
+    "file": "data\\raw\\porschepiëch_family.txt",
+    "n_chars": 3730
+  },
+  "Porsche (disambiguation)": {
+    "url": "https://en.wikipedia.org/wiki/Porsche_(disambiguation)",
+    "depth": 1,
+    "file": "data\\raw\\porsche_disambiguation.txt",
+    "n_chars": 2414
+  },
+  "Porsche 114": {
+    "url": "https://en.wikipedia.org/wiki/Porsche_114",
+    "depth": 1,
+    "file": "data\\raw\\porsche_114.txt",
+    "n_chars": 2380
+  },
+  "Porsche 356": {
+    "url": "https://en.wikipedia.org/wiki/Porsche_356",
+    "depth": 1,
+    "file": "data\\raw\\porsche_356.txt",
+    "n_chars": 15762
+  },
+  "Porsche 356/1": {
+    "url": "https://en.wikipedia.org/wiki/Porsche_356/1",
+    "depth": 1,
+    "file": "data\\raw\\porsche_3561.txt",
+    "n_chars": 1121
+  },
+  "Porsche 356/2": {
+    "url": "https://en.wikipedia.org/wiki/Porsche_356/2",
+    "depth": 1,
+    "file": "data\\raw\\porsche_3562.txt",
+    "n_chars": 5428
+  },
+  "Porsche 356SL": {
+    "url": "https://en.wikipedia.org/wiki/Porsche_356SL",
+    "depth": 1,
+    "file": "data\\raw\\porsche_356sl.txt",
+    "n_chars": 11959
+  },
+  "Cisitalia Grand Prix": {
+    "url": "https://en.wikipedia.org/wiki/Cisitalia_Grand_Prix",
+    "depth": 1,
+    "file": "data\\raw\\cisitalia_grand_prix.txt",
+    "n_chars": 4070
+  },
+  "Porsche 542": {
+    "url": "https://en.wikipedia.org/wiki/Porsche_542",
+    "depth": 1,
+    "file": "data\\raw\\porsche_542.txt",
+    "n_chars": 1005
+  },
+  "Porsche 597": {
+    "url": "https://en.wikipedia.org/wiki/Porsche_597",
+    "depth": 1,
+    "file": "data\\raw\\porsche_597.txt",
+    "n_chars": 2731
+  },
+  "Porsche 64": {
+    "url": "https://en.wikipedia.org/wiki/Porsche_64",
+    "depth": 1,
+    "file": "data\\raw\\porsche_64.txt",
+    "n_chars": 2772
+  },
+  "Porsche 645": {
+    "url": "https://en.wikipedia.org/wiki/Porsche_645",
+    "depth": 1,
+    "file": "data\\raw\\porsche_645.txt",
+    "n_chars": 7105
+  },
+  "Porsche Typ 754 T7": {
+    "url": "https://en.wikipedia.org/wiki/Porsche_Typ_754_T7",
+    "depth": 1,
+    "file": "data\\raw\\porsche_typ_754_t7.txt",
+    "n_chars": 624
+  },
+  "Porsche 718": {
+    "url": "https://en.wikipedia.org/wiki/Porsche_718",
+    "depth": 1,
+    "file": "data\\raw\\porsche_718.txt",
+    "n_chars": 6703
+  },
+  "Porsche 718 Boxster and Cayman (982)": {
+    "url": "https://en.wikipedia.org/wiki/Porsche_718_Boxster_and_Cayman_(982)",
+    "depth": 1,
+    "file": "data\\raw\\porsche_718_boxster_and_cayman_982.txt",
+    "n_chars": 13652
+  },
+  "Porsche 787": {
+    "url": "https://en.wikipedia.org/wiki/Porsche_787",
+    "depth": 1,
+    "file": "data\\raw\\porsche_787.txt",
+    "n_chars": 3237
+  },
+  "Porsche 804": {
+    "url": "https://en.wikipedia.org/wiki/Porsche_804",
+    "depth": 1,
+    "file": "data\\raw\\porsche_804.txt",
+    "n_chars": 16148
+  },
+  "Porsche 901": {
+    "url": "https://en.wikipedia.org/wiki/Porsche_901",
+    "depth": 1,
+    "file": "data\\raw\\porsche_901.txt",
+    "n_chars": 2362
+  },
+  "Porsche 906": {
+    "url": "https://en.wikipedia.org/wiki/Porsche_906",
+    "depth": 1,
+    "file": "data\\raw\\porsche_906.txt",
+    "n_chars": 10083
+  },
+  "Porsche 907": {
+    "url": "https://en.wikipedia.org/wiki/Porsche_907",
+    "depth": 1,
+    "file": "data\\raw\\porsche_907.txt",
+    "n_chars": 8122
+  },
+  "Porsche 908": {
+    "url": "https://en.wikipedia.org/wiki/Porsche_908",
+    "depth": 1,
+    "file": "data\\raw\\porsche_908.txt",
+    "n_chars": 15645
+  },
+  "Porsche 909 Bergspyder": {
+    "url": "https://en.wikipedia.org/wiki/Porsche_909_Bergspyder",
+    "depth": 1,
+    "file": "data\\raw\\porsche_909_bergspyder.txt",
+    "n_chars": 3809
+  },
+  "Porsche 910": {
+    "url": "https://en.wikipedia.org/wiki/Porsche_910",
+    "depth": 1,
+    "file": "data\\raw\\porsche_910.txt",
+    "n_chars": 5886
+  },
+  "Porsche 911 (930)": {
+    "url": "https://en.wikipedia.org/wiki/Porsche_911_(930)",
+    "depth": 1,
+    "file": "data\\raw\\porsche_911_930.txt",
+    "n_chars": 11316
+  },
+  "Porsche 911 (964)": {
+    "url": "https://en.wikipedia.org/wiki/Porsche_911_(964)",
+    "depth": 1,
+    "file": "data\\raw\\porsche_911_964.txt",
+    "n_chars": 20209
+  },
+  "Porsche 911 (991)": {
+    "url": "https://en.wikipedia.org/wiki/Porsche_911_(991)",
+    "depth": 1,
+    "file": "data\\raw\\porsche_911_991.txt",
+    "n_chars": 23309
+  },
+  "Porsche 911 (992)": {
+    "url": "https://en.wikipedia.org/wiki/Porsche_911_(992)",
+    "depth": 1,
+    "file": "data\\raw\\porsche_911_992.txt",
+    "n_chars": 28665
+  },
+  "Porsche 911 (993)": {
+    "url": "https://en.wikipedia.org/wiki/Porsche_911_(993)",
+    "depth": 1,
+    "file": "data\\raw\\porsche_911_993.txt",
+    "n_chars": 22692
+  }
+}

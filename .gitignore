@@ -1,0 +1,39 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.ipynb_checkpoints/
+
+# Env
+.env
+
+# Data (giữ structure, không commit nội dung)
+data/raw/*
+data/processed/*
+data/triples/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/triples/.gitkeep
+
+# Vector store
+chroma_db/
+
+# Neo4j local
+neo4j_data/
+neo4j_logs/
+neo4j_import/
+neo4j_plugins/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Benchmark output
+benchmark/results_*.csv
+benchmark/results_*.json

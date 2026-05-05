@@ -1,0 +1,156 @@
+{
+  "metadata": {
+    "topic": "Porsche Supercars Network",
+    "n_questions": 20,
+    "difficulty_breakdown": {
+      "1-hop": 6,
+      "2-hop": 8,
+      "multi-entity": 6
+    },
+    "scoring_note": "expected_keywords used for rough auto-grading; final correctness assessed manually for hallucination."
+  },
+  "questions": [
+    {
+      "id": 1,
+      "type": "1-hop",
+      "question": "Who founded Porsche?",
+      "expected": "Ferdinand Porsche",
+      "expected_keywords": ["Ferdinand Porsche"]
+    },
+    {
+      "id": 2,
+      "type": "1-hop",
+      "question": "In what year was the original Porsche 911 introduced?",
+      "expected": "1963 (debuted at the Frankfurt Motor Show); production from 1964",
+      "expected_keywords": ["1963", "1964"]
+    },
+    {
+      "id": 3,
+      "type": "1-hop",
+      "question": "Who is the current CEO of Volkswagen Group?",
+      "expected": "Oliver Blume",
+      "expected_keywords": ["Oliver Blume"]
+    },
+    {
+      "id": 4,
+      "type": "1-hop",
+      "question": "Where is Porsche AG headquartered?",
+      "expected": "Stuttgart, Germany (specifically the Zuffenhausen district)",
+      "expected_keywords": ["Stuttgart", "Zuffenhausen"]
+    },
+    {
+      "id": 5,
+      "type": "1-hop",
+      "question": "Who designed the original shape of the Porsche 911?",
+      "expected": "Ferdinand Alexander Porsche (Butzi)",
+      "expected_keywords": ["Ferdinand Alexander Porsche", "Butzi"]
+    },
+    {
+      "id": 6,
+      "type": "1-hop",
+      "question": "What is widely considered the first Porsche-branded automobile?",
+      "expected": "Porsche 64 (1939) — also known as Type 64",
+      "expected_keywords": ["Porsche 64", "Type 64"]
+    },
+
+    {
+      "id": 7,
+      "type": "2-hop",
+      "question": "The chief engineer behind the Porsche 917 went on to lead which automotive group?",
+      "expected": "Ferdinand Piëch led Volkswagen Group",
+      "expected_keywords": ["Ferdinand Piëch", "Volkswagen"]
+    },
+    {
+      "id": 8,
+      "type": "2-hop",
+      "question": "Which Porsche hypercar succeeded the Carrera GT as the brand's flagship halo car?",
+      "expected": "Porsche 918 Spyder",
+      "expected_keywords": ["918 Spyder"]
+    },
+    {
+      "id": 9,
+      "type": "2-hop",
+      "question": "Who is the father of Ferry Porsche?",
+      "expected": "Ferdinand Porsche",
+      "expected_keywords": ["Ferdinand Porsche"]
+    },
+    {
+      "id": 10,
+      "type": "2-hop",
+      "question": "Which earlier Porsche prototype became the design basis for the 911?",
+      "expected": "Porsche Typ 754 T7 (and the 901 prototype)",
+      "expected_keywords": ["754", "T7", "901"]
+    },
+    {
+      "id": 11,
+      "type": "2-hop",
+      "question": "How many consecutive 24 Hours of Le Mans overall victories did the Porsche 919 Hybrid achieve?",
+      "expected": "Three consecutive overall wins (2015, 2016, 2017)",
+      "expected_keywords": ["three", "3", "2015", "2016", "2017"]
+    },
+    {
+      "id": 12,
+      "type": "2-hop",
+      "question": "Who is Wolfgang Porsche's grandfather?",
+      "expected": "Ferdinand Porsche",
+      "expected_keywords": ["Ferdinand Porsche"]
+    },
+    {
+      "id": 13,
+      "type": "2-hop",
+      "question": "Which Porsche supercar from the 2010s introduced plug-in hybrid technology to the brand's halo lineup?",
+      "expected": "Porsche 918 Spyder (introduced 2013)",
+      "expected_keywords": ["918 Spyder"]
+    },
+    {
+      "id": 14,
+      "type": "2-hop",
+      "question": "What is the ownership relationship between Porsche SE and Volkswagen Group?",
+      "expected": "Porsche SE is the majority shareholder / largest single shareholder of Volkswagen Group",
+      "expected_keywords": ["majority shareholder", "Porsche SE", "Volkswagen"]
+    },
+
+    {
+      "id": 15,
+      "type": "multi-entity",
+      "question": "Name three Porsche racing prototypes that competed at the 24 Hours of Le Mans.",
+      "expected": "Any three of: Porsche 917, 935, 956, 962, RS Spyder, 919 Hybrid",
+      "expected_keywords": ["917", "935", "956", "962", "919"]
+    },
+    {
+      "id": 16,
+      "type": "multi-entity",
+      "question": "Which automotive brands are owned by Volkswagen Group besides Porsche?",
+      "expected": "Audi, Lamborghini, Bentley, Bugatti, SEAT, Škoda (any several of these)",
+      "expected_keywords": ["Audi", "Lamborghini", "Bentley", "Bugatti"]
+    },
+    {
+      "id": 17,
+      "type": "multi-entity",
+      "question": "List the major internal codename generations of the Porsche 911.",
+      "expected": "901, 930, 964, 993, 996, 997, 991, 992",
+      "expected_keywords": ["901", "930", "964", "993", "991", "992"]
+    },
+    {
+      "id": 18,
+      "type": "multi-entity",
+      "question": "Name notable engineers in Porsche's racing history.",
+      "expected": "Hans Mezger, Norbert Singer, Ferdinand Piëch",
+      "expected_keywords": ["Hans Mezger", "Norbert Singer", "Ferdinand Piëch"]
+    },
+    {
+      "id": 19,
+      "type": "multi-entity",
+      "question": "Who are the members of the Porsche-Piëch family mentioned in this corpus?",
+      "expected": "Ferdinand Porsche, Ferry Porsche, Ferdinand Piëch, Wolfgang Porsche, Anton Piëch, Louise Piëch, Ferdinand Alexander Porsche",
+      "expected_keywords": ["Ferdinand Porsche", "Ferry Porsche", "Ferdinand Piëch", "Wolfgang Porsche"]
+    },
+    {
+      "id": 20,
+      "type": "multi-entity",
+      "question": "Who are Porsche's main supercar competitors covered in this corpus?",
+      "expected": "Ferrari, Lamborghini, McLaren Automotive, Bugatti",
+      "expected_keywords": ["Ferrari", "Lamborghini", "McLaren", "Bugatti"]
+    }
+  ]
+}

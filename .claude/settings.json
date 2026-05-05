@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(docker compose up -d)",
+      "PowerShell(docker compose ps)",
+      "Bash(tail -30 \"/c/Users/Khaph/AppData/Local/Temp/claude/d--VinUni-Track3-Day19-Track03-DoMinhPhuc-2A202600039/17720f05-f80e-423a-a373-fdc245880c48/tasks/bplf47eiy.output\" 2>/dev/null || echo \"log not yet flushed\")",
+      "Read(//c/Users/Khaph/AppData/Local/Temp/claude/d--VinUni-Track3-Day19-Track03-DoMinhPhuc-2A202600039/17720f05-f80e-423a-a373-fdc245880c48/tasks/**)",
+      "PowerShell(.\\\\.venv\\\\Scripts\\\\python.exe -c \"import openai, neo4j, networkx, matplotlib, wikipediaapi, chromadb, tiktoken, dotenv, pandas, tqdm; print\\('All core imports OK'\\); print\\('openai', openai.__version__\\); print\\('neo4j', neo4j.__version__\\); print\\('chromadb', chromadb.__version__\\)\")",
+      "PowerShell(.\\\\.venv\\\\Scripts\\\\python.exe -c \"from neo4j import GraphDatabase; d = GraphDatabase.driver\\('bolt://localhost:7687', auth=\\('neo4j','graphrag123'\\)\\); d.verify_connectivity\\(\\); print\\('Neo4j connectivity: OK'\\); d.close\\(\\)\")",
+      "Bash(.venv/Scripts/python.exe -c ' *)",
+      "PowerShell(.\\\\.venv\\\\Scripts\\\\python.exe -m src.extractor)",
+      "PowerShell(docker compose ps --format \"{{.Name}} {{.Status}}\")"
+    ]
+  }
+}

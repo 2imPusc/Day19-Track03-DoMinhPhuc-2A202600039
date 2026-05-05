@@ -1,0 +1,88 @@
+{
+  "topic": "Porsche Supercars Network",
+  "description": "Hệ sinh thái siêu xe Porsche: hãng + holding, các mẫu siêu xe huyền thoại (917, 959, Carrera GT, 918 Spyder), modern lineup (Cayenne, Panamera, Taycan), race cars Le Mans, gia đình Porsche-Piëch, kỹ sư + tay đua chủ chốt, công nghệ cốt lõi và đối thủ supercar.",
+  "lang": "en",
+  "max_depth": 1,
+  "max_pages": 80,
+  "seeds": {
+    "manufacturer_and_holding": [
+      "Porsche",
+      "Porsche AG",
+      "Porsche Automobil Holding SE",
+      "Volkswagen Group",
+      "Porsche Motorsport"
+    ],
+    "supercars_classic": [
+      "Porsche 911",
+      "Porsche 911 GT3",
+      "Porsche 911 GT2",
+      "Porsche 911 Turbo",
+      "Porsche 928",
+      "Porsche 944",
+      "Porsche 959",
+      "Porsche Carrera GT",
+      "Porsche 918 Spyder",
+      "Porsche 550",
+      "Porsche 904",
+      "Porsche 935"
+    ],
+    "supercars_modern": [
+      "Porsche Boxster",
+      "Porsche Cayman",
+      "Porsche Cayenne",
+      "Porsche Panamera",
+      "Porsche Macan",
+      "Porsche Taycan",
+      "Porsche Mission X"
+    ],
+    "race_cars_and_heritage": [
+      "Porsche 917",
+      "Porsche 956",
+      "Porsche 962",
+      "Porsche 919 Hybrid",
+      "Porsche RS Spyder",
+      "24 Hours of Le Mans",
+      "Porsche in motorsport"
+    ],
+    "founders_and_leaders": [
+      "Ferdinand Porsche",
+      "Ferry Porsche",
+      "Ferdinand Piëch",
+      "Wolfgang Porsche",
+      "Oliver Blume"
+    ],
+    "engineers_and_drivers": [
+      "Hans Mezger",
+      "Norbert Singer",
+      "Hurley Haywood",
+      "Walter Röhrl"
+    ],
+    "core_technology": [
+      "Mezger engine",
+      "Porsche Doppelkupplung"
+    ],
+    "competitors": [
+      "Ferrari",
+      "Lamborghini",
+      "McLaren Automotive",
+      "Bugatti"
+    ]
+  },
+  "depth1_keywords": [
+    "Porsche",
+    "Mezger",
+    "Piëch",
+    "Le Mans",
+    "Zuffenhausen",
+    "Weissach",
+    "Targa Florio",
+    "Carrera Panamericana",
+    "Group C",
+    "Flat-six",
+    "Flat-twelve",
+    "FIA World Endurance",
+    "IMSA",
+    "Nürburgring",
+    "RUF"
+  ]
+}
